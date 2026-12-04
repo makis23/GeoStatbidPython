@@ -1,0 +1,35 @@
+# -*- coding: utf-8 -*-
+"""
+Created on Mon Dec  8 04:53:38 2025
+
+@author: User
+"""
+{"name": "HockeyMonkey", "merchant_id": "5630726", "customer_id": "8349021709", "ga4_id": "338496321"},
+{"name": "GoalieMonkey", "merchant_id": "6027366", "customer_id": "6278923025", "ga4_id": "314709220"},
+{"name": "BaseballMonkey", "merchant_id": "6153786", "customer_id": "8050129282", "ga4_id": "314681190"},
+{"name": "LacrosseMonkey", "merchant_id": "5630446", "customer_id": "8730313021", "ga4_id": "314664061"},
+{"name": "HockeyMonkey CA", "merchant_id": "123140838", "customer_id": "7378211911", "ga4_id": "314721579"},
+{"name": "Dungarees", "merchant_id": "1162823", "customer_id": "7768735979", "ga4_id": "321286219"},
+{"name": "TackleDirect", "merchant_id": None, "customer_id": "2535347594", "ga4_id": "306388981"},
+{"name": "Outdoor Research", "merchant_id": "10093030", "customer_id": "3071397038", "ga4_id": "359642707"},
+{"name": "RoyalSwimmingPools.com", "merchant_id": "385770", "customer_id": "9744442392", "ga4_id": "333681847"},
+{"name": "Skid Steer Solutions", "merchant_id": "100003059", "customer_id": "5299282160", "ga4_id": "347386050"},
+{"name": "MojoMotoSport", "merchant_id": "7189068", "customer_id": "4627964051", "ga4_id": "385380170"},
+{"name": "Grovemade", "merchant_id": "112090882", "customer_id": "7628371067", "ga4_id": "316843262"},
+{"name": "People's Choice Beef Jerky", "merchant_id": "100835897", "customer_id": "9100328406", "ga4_id": "320579204"},
+{"name": "Weaver Leather Supply", "merchant_id": "11022658", "customer_id": "4247630085", "ga4_id": "316832699"},
+{"name": "123Inkjets.com", "merchant_id": "5289177", "customer_id": "2601934797", "ga4_id": "375678135"},
+{"name": "QuickShipToner.com", "merchant_id": "2798429", "customer_id": "8793810935", "ga4_id": "376174326"},
+{"name": "orchardvalleysupply.com", "merchant_id": "319563374", "customer_id": "4656339546", "ga4_id": "312463414"},
+{"name": "Chantelle US", "merchant_id": "9478567", "customer_id": "7815676732", "ga4_id": "330975747"},
+{"name": "Adventure Wagon", "merchant_id": "5308181335", "customer_id": "8049072258", "ga4_id": "336199735"},
+{"name": "ScaffoldMart", "merchant_id": "100542550", "customer_id": "3672071092", "ga4_id": "378355568"},
+{"name": "Daniel House Club", "merchant_id": "528306214", "customer_id": "8879181709", "ga4_id": "341449667"},
+{"name": "Revo", "merchant_id": "134557187", "customer_id": "4680780528", "ga4_id": "325627509"},
+{"name": "Taylor Toolworks", "merchant_id": "142439541", "customer_id": "1908446271", "ga4_id": "343877510"},
+{"name": "Simply Seattle", "merchant_id": "145364643", "customer_id": "2230355745", "ga4_id": "314888812"},
+{"name": "Weaver Livestock", "merchant_id": "125924953", "customer_id": "4247630085", "ga4_id": "316836036"},
+{"name": "Weaver Equine", "merchant_id": "571127580", "customer_id": "4247630085", "ga4_id": "316893385"},
+{"name": "Microscope.com", "merchant_id": "9032503", "customer_id": "1317845210", "ga4_id": "332946043"},
+{"name": "Burts Powersports", "merchant_id": None, "customer_id": "8178348435", "ga4_id": None},
+{"name": "LocalMonkey", "merchant_id": None, "customer_id": "1038901390", "ga4_id": None},

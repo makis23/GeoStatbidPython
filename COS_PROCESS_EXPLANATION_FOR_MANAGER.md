@@ -1,0 +1,11 @@
+# COS Analysis Process - Manager Explanation
+
+**How Our COS Analysis Process Works:**
+
+Our process mathematically calculates the ideal Cost of Sale (COS) target for each brand based on their margin data, expenses (shipping, processing fees), and customer lifetime value—this target represents the optimal spending level that maximizes profit. We then compare each brand's actual COS (from their Google Ads performance) against this calculated ideal target to identify overspenders (spending too much relative to the target) and underspenders (spending too little). For underspenders, we use statistical models derived from 1.5 years of historical data to predict how much additional revenue could be generated if they scaled their spend to the ideal target—this "money left on table" quantifies the opportunity. For overspenders, we calculate how much they're over-spending beyond the ideal target, which represents excess spend that could be returned or reallocated. The entire analysis uses data-driven statistical methods: we test multiple mathematical models (linear, quadratic, logarithmic, power law) for each brand and select the most statistically appropriate one based on historical spend-revenue relationships, ensuring our predictions are grounded in actual data rather than assumptions. The goal is simple: minimize the gap between actual COS and our calculated ideal COS, which directly translates to maximizing gross profit by optimizing advertising spend efficiency.
+
+---
+
+**Simple Version (Even More Concise):**
+
+We calculate the ideal COS target for each brand using their margin and expenses—this tells us exactly where they should be spending. We then compare their actual spending against this target: if they're below target, we calculate how much revenue they're missing ("money left on table"); if they're above target, we calculate how much they're over-spending. Our calculations use statistical models based on 1.5 years of historical data to ensure accuracy, automatically selecting the best mathematical relationship for each brand. The entire goal is to get actual spending as close as possible to the ideal target, which maximizes profit by optimizing advertising efficiency.

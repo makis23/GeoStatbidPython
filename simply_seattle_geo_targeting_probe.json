@@ -1,0 +1,17 @@
+{
+  "window": {
+    "start": "2026-05-18",
+    "end": "2026-07-13"
+  },
+  "campaigns_with_test_exclusions": [],
+  "spend_user_location": {
+    "CONTROL": 2.026952,
+    "HOLDOUT_OR_OTHER": 57087.582423,
+    "TEST": 9659.835868
+  },
+  "spend_geographic_view": {
+    "CONTROL": 2.026952,
+    "HOLDOUT_OR_OTHER": 57087.582423,
+    "TEST": 9659.835868
+  }
+}

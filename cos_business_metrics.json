@@ -1,0 +1,11 @@
+{
+  "average_order_value": 200,
+  "average_lifetime_revenue": 250,
+  "average_cogs_pct": 50,
+  "average_shipping_pct": 12,
+  "average_processing_pct": 2.9,
+  "other_per_transaction_pct": 0,
+  "desired_profit_pct": 0,
+  "optimize_for_lifetime": false,
+  "use_multi_ic_cos_only": true
+}

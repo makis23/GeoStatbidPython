@@ -1,0 +1,282 @@
+{
+  "last_updated": "2026-01-26",
+  "clients": {
+    "Daniel House Club": {
+      "history": [
+        {
+          "date": "2026-01-26",
+          "data_quality_score": 5.0,
+          "correlation": 0.782,
+          "ml_coverage_pct": 1.9,
+          "cos_drivers_r2": 28.9,
+          "best_method_mae": 15.53,
+          "overfitting_rate_pct": 0
+        },
+        {
+          "date": "2026-01-26",
+          "data_quality_score": 5.0,
+          "correlation": 0.782,
+          "ml_coverage_pct": 1.9,
+          "cos_drivers_r2": 28.8,
+          "best_method_mae": 15.52,
+          "overfitting_rate_pct": 0
+        },
+        {
+          "date": "2026-01-26",
+          "data_quality_score": 5.0,
+          "correlation": 0.782,
+          "ml_coverage_pct": 1.9,
+          "cos_drivers_r2": 28.8,
+          "best_method_mae": 15.56,
+          "overfitting_rate_pct": 0
+        },
+        {
+          "date": "2026-01-26",
+          "data_quality_score": 5.0,
+          "correlation": 0.782,
+          "ml_coverage_pct": 1.9,
+          "cos_drivers_r2": 28.8,
+          "best_method_mae": 15.56,
+          "overfitting_rate_pct": 0
+        }
+      ],
+      "data_quality_score": 5.0,
+      "rating": "FAIR",
+      "correlation": 0.782,
+      "correlation_strength": "STRONG",
+      "ml_coverage_pct": 1.9,
+      "ml_coverage_count": "4/213",
+      "total_observations": 0,
+      "mean_obs_per_brand": 0,
+      "brands_with_8plus_obs": 0,
+      "brands_with_8plus_pct": 0.0,
+      "brands_with_20plus_obs": 0,
+      "brands_with_20plus_pct": 0.0,
+      "cos_drivers_r2": 28.8,
+      "global_model_r2": 0,
+      "global_model_type": "Unknown",
+      "best_method": "Mathematical",
+      "best_method_mae": 15.56,
+      "avg_ml_confidence": 28.0,
+      "overfitting_rate_pct": 0,
+      "overfitting_count": "0/0",
+      "improvement_pct": {
+        "data_quality_score": 0.0,
+        "correlation": 0.0,
+        "ml_coverage_pct": 0.0,
+        "cos_drivers_r2": 0.0,
+        "best_method_mae": 0.0,
+        "overfitting_rate_pct": null
+      }
+    },
+    "Simply Seattle": {
+      "history": [
+        {
+          "date": "2026-01-26",
+          "data_quality_score": 6.7,
+          "correlation": 0.999,
+          "ml_coverage_pct": 68.1,
+          "cos_drivers_r2": 57.6,
+          "best_method_mae": 10.58,
+          "overfitting_rate_pct": 0
+        },
+        {
+          "date": "2026-01-26",
+          "data_quality_score": 6.7,
+          "correlation": 0.999,
+          "ml_coverage_pct": 68.1,
+          "cos_drivers_r2": 57.6,
+          "best_method_mae": 10.58,
+          "overfitting_rate_pct": 0
+        },
+        {
+          "date": "2026-01-26",
+          "data_quality_score": 6.7,
+          "correlation": 0.999,
+          "ml_coverage_pct": 68.1,
+          "cos_drivers_r2": 57.6,
+          "best_method_mae": 10.58,
+          "overfitting_rate_pct": 0
+        },
+        {
+          "date": "2026-01-26",
+          "data_quality_score": 6.7,
+          "correlation": 0.999,
+          "ml_coverage_pct": 68.1,
+          "cos_drivers_r2": 57.6,
+          "best_method_mae": 10.58,
+          "overfitting_rate_pct": 0
+        }
+      ],
+      "data_quality_score": 6.7,
+      "rating": "MODERATE",
+      "correlation": 0.999,
+      "correlation_strength": "STRONG",
+      "ml_coverage_pct": 68.1,
+      "ml_coverage_count": "62/91",
+      "total_observations": 0,
+      "mean_obs_per_brand": 0,
+      "brands_with_8plus_obs": 0,
+      "brands_with_8plus_pct": 0.0,
+      "brands_with_20plus_obs": 0,
+      "brands_with_20plus_pct": 0.0,
+      "cos_drivers_r2": 57.6,
+      "global_model_r2": 0,
+      "global_model_type": "Unknown",
+      "best_method": "Hybrid",
+      "best_method_mae": 10.58,
+      "avg_ml_confidence": 64.5,
+      "overfitting_rate_pct": 0,
+      "overfitting_count": "0/0",
+      "improvement_pct": {
+        "data_quality_score": 0.0,
+        "correlation": 0.0,
+        "ml_coverage_pct": 0.0,
+        "cos_drivers_r2": 0.0,
+        "best_method_mae": 0.0,
+        "overfitting_rate_pct": null
+      }
+    },
+    "GroveMade": {
+      "history": [
+        {
+          "date": "2026-01-26",
+          "data_quality_score": 7.0,
+          "correlation": 0.973,
+          "ml_coverage_pct": 92.9,
+          "cos_drivers_r2": 44.3,
+          "best_method_mae": 12.03,
+          "overfitting_rate_pct": 0
+        },
+        {
+          "date": "2026-01-26",
+          "data_quality_score": 7.0,
+          "correlation": 0.973,
+          "ml_coverage_pct": 92.9,
+          "cos_drivers_r2": 44.3,
+          "best_method_mae": 12.03,
+          "overfitting_rate_pct": 0
+        }
+      ],
+      "data_quality_score": 7.0,
+      "rating": "MODERATE",
+      "correlation": 0.973,
+      "correlation_strength": "STRONG",
+      "ml_coverage_pct": 92.9,
+      "ml_coverage_count": "79/85",
+      "total_observations": 0,
+      "mean_obs_per_brand": 0,
+      "brands_with_8plus_obs": 0,
+      "brands_with_8plus_pct": 0.0,
+      "brands_with_20plus_obs": 0,
+      "brands_with_20plus_pct": 0.0,
+      "cos_drivers_r2": 44.3,
+      "global_model_r2": 0,
+      "global_model_type": "Unknown",
+      "best_method": "Mathematical",
+      "best_method_mae": 12.03,
+      "avg_ml_confidence": 41.1,
+      "overfitting_rate_pct": 0,
+      "overfitting_count": "0/0",
+      "improvement_pct": {
+        "data_quality_score": 0.0,
+        "correlation": 0.0,
+        "ml_coverage_pct": 0.0,
+        "cos_drivers_r2": 0.0,
+        "best_method_mae": 0.0,
+        "overfitting_rate_pct": null
+      }
+    },
+    "BaseballMonkey": {
+      "history": [
+        {
+          "date": "2026-01-26",
+          "data_quality_score": 6.5,
+          "correlation": 0.991,
+          "ml_coverage_pct": 61.7,
+          "cos_drivers_r2": 50.7,
+          "best_method_mae": 11.01,
+          "overfitting_rate_pct": 0
+        },
+        {
+          "date": "2026-01-26",
+          "data_quality_score": 6.5,
+          "correlation": 0.991,
+          "ml_coverage_pct": 61.7,
+          "cos_drivers_r2": 50.7,
+          "best_method_mae": 11.01,
+          "overfitting_rate_pct": 0
+        }
+      ],
+      "data_quality_score": 6.5,
+      "rating": "MODERATE",
+      "correlation": 0.991,
+      "correlation_strength": "STRONG",
+      "ml_coverage_pct": 61.7,
+      "ml_coverage_count": "74/120",
+      "total_observations": 0,
+      "mean_obs_per_brand": 0,
+      "brands_with_8plus_obs": 0,
+      "brands_with_8plus_pct": 0.0,
+      "brands_with_20plus_obs": 0,
+      "brands_with_20plus_pct": 0.0,
+      "cos_drivers_r2": 50.7,
+      "global_model_r2": 0,
+      "global_model_type": "Unknown",
+      "best_method": "ML-Optimized",
+      "best_method_mae": 11.01,
+      "avg_ml_confidence": 46.3,
+      "overfitting_rate_pct": 0,
+      "overfitting_count": "0/0",
+      "improvement_pct": {
+        "data_quality_score": 0.0,
+        "correlation": 0.0,
+        "ml_coverage_pct": 0.0,
+        "cos_drivers_r2": 0.0,
+        "best_method_mae": 0.0,
+        "overfitting_rate_pct": null
+      }
+    },
+    "LacrosseMonkey": {
+      "history": [
+        {
+          "date": "2026-01-26",
+          "data_quality_score": 6.4,
+          "correlation": 0.997,
+          "ml_coverage_pct": 48.6,
+          "cos_drivers_r2": 63.8,
+          "best_method_mae": 7.93,
+          "overfitting_rate_pct": 0
+        }
+      ],
+      "data_quality_score": 6.4,
+      "rating": "MODERATE",
+      "correlation": 0.997,
+      "correlation_strength": "STRONG",
+      "ml_coverage_pct": 48.6,
+      "ml_coverage_count": "35/72",
+      "total_observations": 0,
+      "mean_obs_per_brand": 0,
+      "brands_with_8plus_obs": 0,
+      "brands_with_8plus_pct": 0.0,
+      "brands_with_20plus_obs": 0,
+      "brands_with_20plus_pct": 0.0,
+      "cos_drivers_r2": 63.8,
+      "global_model_r2": 0,
+      "global_model_type": "Unknown",
+      "best_method": "ML-Optimized",
+      "best_method_mae": 7.93,
+      "avg_ml_confidence": 53.8,
+      "overfitting_rate_pct": 0,
+      "overfitting_count": "0/0",
+      "improvement_pct": {
+        "data_quality_score": null,
+        "correlation": null,
+        "ml_coverage_pct": null,
+        "cos_drivers_r2": null,
+        "best_method_mae": null,
+        "overfitting_rate_pct": null
+      }
+    }
+  }
+}

@@ -1,0 +1,4566 @@
+[
+  {
+    "client_name": "HockeyMonkey",
+    "property_id": "338496321",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "GoalieMonkey",
+    "property_id": "314709220",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "BaseballMonkey",
+    "property_id": "314681190",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "LacrosseMonkey",
+    "property_id": "314664061",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "HockeyMonkey CA",
+    "property_id": "314721579",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Dungarees",
+    "property_id": "321286219",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "TackleDirect",
+    "property_id": "306388981",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Outdoor Research",
+    "property_id": "359642707",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "RoyalSwimmingPools.com",
+    "property_id": "333681847",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Skid Steer Solutions",
+    "property_id": "347386050",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "MojoMotoSport",
+    "property_id": "385380170",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Grovemade",
+    "property_id": "316843262",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "People's Choice Beef Jerky",
+    "property_id": "320579204",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Weaver Leather Supply",
+    "property_id": "316832699",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "123Inkjets.com",
+    "property_id": "375678135",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "QuickShipToner.com",
+    "property_id": "376174326",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "orchardvalleysupply.com",
+    "property_id": "312463414",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Chantelle US",
+    "property_id": "330975747",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Adventure Wagon",
+    "property_id": "336199735",
+    "product_details": {
+      "itemBrand": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "itemCategory": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "itemCategory2": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "itemCategory3": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "itemCategory4": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "itemCategory5": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "itemId": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "itemName": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "itemSku": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "itemVariant": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "customEvent:gpc": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "customEvent:product_category_google": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "googleProductCategory": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "customEvent:product_brand": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "customEvent:product_gender": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "customEvent:sport": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      },
+      "customEvent:use_case": {
+        "status": "ERROR",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "403 User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/property-id."
+      }
+    }
+  },
+  {
+    "client_name": "ScaffoldMart",
+    "property_id": "378355568",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Daniel House Club",
+    "property_id": "341449667",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Revo",
+    "property_id": "325627509",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Taylor Toolworks",
+    "property_id": "343877510",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Kangol",
+    "property_id": "330702011",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Simply Seattle",
+    "property_id": "314888812",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Weaver Livestock",
+    "property_id": "316836036",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Weaver Equine",
+    "property_id": "316893385",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  },
+  {
+    "client_name": "Microscope.com",
+    "property_id": "332946043",
+    "product_details": {
+      "itemBrand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory2": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory3": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory4": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemCategory5": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemId": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemName": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemSku": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "itemVariant": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "product_type_tree": {},
+    "google_product_category": {
+      "customEvent:google_product_category": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:gpc": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_category_google": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "googleProductCategory": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "title_fields": {},
+    "brand_fields": {
+      "customEvent:brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_brand": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "gender_fields": {
+      "customEvent:gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:product_gender": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    },
+    "sport_use_case_fields": {
+      "customEvent:product_use": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:sport": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      },
+      "customEvent:use_case": {
+        "status": "INVALID",
+        "unique_values": 0,
+        "total_revenue": 0,
+        "sample_values": [],
+        "error": "Dimension does not exist"
+      }
+    }
+  }
+]
